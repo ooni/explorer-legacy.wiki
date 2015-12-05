@@ -2,7 +2,7 @@
 Currently, `ooni-api` is based on [strongloop](https://strongloop.com/) - an API framework for node.js.
 
 ### Models
-The models that I have come up with lend themselves to star schemas, that is, there is a single normalized fact table, and several denormalized dimension tables linked to the fact table via foreign keys - a design (very) commonly used in data warehousing applications. 
+The models that I have come up with lend themselves to star schemas, that is, there is a single normalized fact table, and several denormalized dimension tables linked to the fact table via foreign keys - a design (very) commonly used in data warehousing applications - this design proposal is strongly related to [issue #4](https://github.com/TheTorProject/ooni-api/issues/4)
 
 Since we will (very) likely need to use a table for each test (i.e. a table for `bridge_reachability` and another for `http_connect`) - there will be a fact table per test. 
 
